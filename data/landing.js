@@ -10,20 +10,20 @@ import {
 // Stats Data
 export const statsData = [
   {
-    value: "50K+",
-    label: "Active Users",
-  },
-  {
-    value: "$2B+",
+    value: "1000+",
     label: "Transactions Tracked",
   },
   {
-    value: "99.9%",
-    label: "Uptime",
+    value: "50+",
+    label: "Active Users",
   },
   {
-    value: "4.9/5",
-    label: "User Rating",
+    value: "99%",
+    label: "Accuracy",
+  },
+  {
+    value: "24/7",
+    label: "Support",
   },
 ];
 
@@ -53,13 +53,13 @@ export const featuresData = [
   },
   {
     icon: <Globe className="h-8 w-8 text-gray-500 dark:text-gray-300" />,
-    title: "Multi-Currency",
-    description: "Support for multiple currencies with real-time conversion",
+    title: "Investment Tracking",
+    description: "Track your stocks and mutual fund investments in real-time",
   },
   {
     icon: <Zap className="h-8 w-8 text-gray-500 dark:text-gray-300" />,
-    title: "Automated Insights",
-    description: "Get automated financial insights and recommendations",
+    title: "AI Financial Advisor",
+    description: "Get personalized financial advice powered by AI",
   },
 ];
 
@@ -88,31 +88,31 @@ export const howItWorksData = [
 // Testimonials Data
 export const testimonialsData = [
   {
-    name: "Pratik Mahajaan",
-    role: "Small Business Owner",
+    name: "Pratik Mahajan",
+    role: "Developer & Creator",
     image: "https://randomuser.me/api/portraits/men/75.jpg",
     quote:
-      "Paisa+ has transformed how I manage my business finances. The insights have helped me identify cost-saving opportunities I never knew existed.",
+      "Built Paisa+ to solve my own finance tracking problems. The AI insights help me make better investment decisions every day.",
   },
   {
-    name: "Piyush khunte",
-    role: "Freelancer",
+    name: "Piyush Khunte",
+    role: "Early Tester",
     image: "https://randomuser.me/api/portraits/men/76.jpg",
     quote:
-      "The receipt scanning feature saves me hours each month. Now I can focus on my work instead of manual data entry and expense tracking.",
+      "The receipt scanning feature is incredibly accurate. Saves me so much time on expense tracking for my freelance work.",
   },
   {
-    name: "Vaibhav pandey",
-    role: "Financial Advisor",
+    name: "Vaibhav Pandey",
+    role: "Beta User",
     image: "https://randomuser.me/api/portraits/men/74.jpg",
     quote:
-      "I recommend Paisa+ to all my clients. The multi-currency support and detailed analytics make it perfect for international investors.",
+      "Love the investment tracking feature. Being able to see all my stocks and mutual funds in one place is a game changer.",
   },
   {
-    name: "om babde",
-    role: "Tech Entrepreneur",
+    name: "Om Babde",
+    role: "Tech Enthusiast",
     image: "https://randomuser.me/api/portraits/men/78.jpg",
     quote:
-      "The AI-driven insights have been a game changer for my personal wealth management. Highly recommended!",
+      "The AI financial advisor gives surprisingly good recommendations. It's like having a personal finance expert in my pocket.",
   },
 ];

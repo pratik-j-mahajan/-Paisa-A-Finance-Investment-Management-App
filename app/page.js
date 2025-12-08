@@ -35,13 +35,13 @@ const LandingPage = () => {
             <span className="text-sm font-medium text-gray-300 group-hover:text-white transition-colors">Welcome to Paisa+</span>
           </div>
 
-          <h1 className="text-7xl md:text-9xl font-black tracking-tighter mb-8 leading-[0.9] mix-blend-overlay opacity-90">
-            FINAL YEAR <br />
-            <span className="landing-gradient-text opacity-100 mix-blend-normal">PROJECT</span>
+          <h1 className="text-7xl md:text-9xl font-black tracking-normal mb-8 leading-[0.9]">
+            <span className="landing-gradient-text-slow">Track</span> <span className="text-gray-300">&</span> <span className="landing-gradient-text-slow">Invest</span> <br />
+            <span className="landing-gradient-text opacity-100 mix-blend-normal">with Paisa+</span>
           </h1>
 
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center mb-20">
-            <Link href="/dashboard">
+            <Link href="/onboarding">
               <Button size="lg" className="h-16 px-12 text-xl rounded-full bg-blue-600 hover:bg-blue-500 text-white font-bold shadow-[0_0_50px_-10px_rgba(37,99,235,0.5)] hover:shadow-[0_0_70px_-10px_rgba(37,99,235,0.7)] hover:scale-105 transition-all border border-blue-400/50">
                 Start Investing <ArrowRight className="ml-2 h-6 w-6" />
               </Button>
@@ -96,10 +96,10 @@ const LandingPage = () => {
         <div className="container mx-auto px-4">
           <div className="mb-24 text-center">
             <h2 className="text-4xl md:text-7xl font-bold mb-6 tracking-tight">
-              Unfair <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-purple-500">Advantage.</span>
+              Powerful <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-purple-500">Features.</span>
             </h2>
             <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-              Tools previously reserved for hedge funds, now in your pocket.
+              Everything you need to manage your finances and investments in one place.
             </p>
           </div>
 
@@ -120,7 +120,7 @@ const LandingPage = () => {
       {/* Infinite Marquee Testimonials */}
       <section className="py-32 overflow-hidden relative z-10">
         <div className="mb-20 text-center">
-          <h2 className="text-3xl font-bold tracking-widest uppercase text-gray-500">Trusted by the best</h2>
+          <h2 className="text-3xl font-bold tracking-widest uppercase text-gray-500">What Users Say</h2>
         </div>
 
         {/* Row 1 - Left */}
@@ -190,7 +190,7 @@ const LandingPage = () => {
           <p className="text-2xl text-gray-400 mb-16 max-w-2xl mx-auto">
             Join the financial revolution. Your future self will thank you.
           </p>
-          <Link href="/dashboard">
+          <Link href="/onboarding">
             <Button size="lg" className="h-24 px-20 text-2xl rounded-full bg-white text-black hover:bg-blue-50 font-black shadow-[0_0_100px_-20px_rgba(255,255,255,0.5)] hover:scale-105 transition-all">
               Get Started Now
             </Button>

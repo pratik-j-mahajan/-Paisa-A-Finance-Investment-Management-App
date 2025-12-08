@@ -34,7 +34,7 @@ export function FundAllocationCard({ accountBalance, currentAllocation }) {
             setIsAllocating(true);
             const amount = parseFloat(data.amount);
 
-            if (amount > accountBalance) {
+            if (amount > (accountBalance || 0)) {
                 toast.error("Insufficient balance");
                 return;
             }
@@ -72,7 +72,7 @@ export function FundAllocationCard({ accountBalance, currentAllocation }) {
                     {/* Account Balance Display */}
                     <div className="flex items-center justify-between p-3 bg-muted rounded-lg">
                         <span className="text-sm text-muted-foreground">Available Balance</span>
-                        <span className="text-lg font-semibold">₹{accountBalance.toLocaleString()}</span>
+                        <span className="text-lg font-semibold">₹{(accountBalance || 0).toLocaleString()}</span>
                     </div>
 
                     {/* Current Allocation */}
@@ -80,7 +80,7 @@ export function FundAllocationCard({ accountBalance, currentAllocation }) {
                         <div className="flex items-center justify-between p-3 bg-green-500/10 border border-green-500/20 rounded-lg">
                             <span className="text-sm text-green-700 dark:text-green-400">Currently Allocated</span>
                             <span className="text-lg font-semibold text-green-700 dark:text-green-400">
-                                ₹{currentAllocation.toLocaleString()}
+                                ₹{(currentAllocation || 0).toLocaleString()}
                             </span>
                         </div>
                     )}
@@ -113,7 +113,7 @@ export function FundAllocationCard({ accountBalance, currentAllocation }) {
                                     variant="outline"
                                     size="sm"
                                     onClick={() => setValue("amount", amount.toString())}
-                                    disabled={isAllocating || amount > accountBalance}
+                                    disabled={isAllocating || amount > (accountBalance || 0)}
                                     className="text-xs"
                                 >
                                     ₹{amount >= 1000 ? `${amount / 1000}K` : amount}
