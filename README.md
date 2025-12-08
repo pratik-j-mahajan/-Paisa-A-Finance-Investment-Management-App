@@ -2,7 +2,7 @@
 
 An all-in-one AI-powered platform for personal finance management featuring expense tracking, budget planning, investment insights, and automated financial reporting with smart analytics.
 
-![Platform Screenshot](https://github.com/user-attachments/assets/1bc50b85-b421-4122-8ba4-ae68b2b61432)
+![Platform Screenshot](./public/screenshot.png)
 
 ## Features
 
